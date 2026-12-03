@@ -191,7 +191,7 @@ nav a:hover,nav a[aria-current=page] {
 }
 
 .content h2 {
-  font:600 clamp(1.5rem,3vw,2rem)/1.2 var(--serif);
+  font:400 clamp(1.5rem,3vw,2rem)/1.2 var(--serif);
   margin:2.8rem 0 1rem;
 }
 
