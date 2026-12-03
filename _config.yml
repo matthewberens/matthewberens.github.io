@@ -1,0 +1,7 @@
+title: Matthew Berens
+description: Environmental biogeochemistry across changing waters and landscapes
+url: ""
+baseurl: ""
+markdown: kramdown
+permalink: pretty
+exclude: [README.md, Gemfile, Gemfile.lock, vendor]
