@@ -2,47 +2,155 @@
 layout: default
 title: Home
 nav: home
-eyebrow: Environmental biogeochemistry · Matthew Berens
+eyebrow: Matthew Berens · Clemson University
 heading: How do changing environments shape the chemistry of water and soils?
-intro: I study the interactions among water, chemistry, and microorganisms that control how nutrients and contaminants move through wetlands, streams, and engineered systems.
+intro: I study how water, chemistry, and microorganisms control the movement and transformation of nutrients and contaminants in wetlands, streams, and engineered systems.
 ---
 
-## Connecting chemistry, ecosystems, and environmental change
+<div class="two-col" markdown="1">
+<div markdown="1">
 
-My research examines the chemical and biological processes that govern water quality across changing landscapes. From redox fluctuations in wetlands and intermittent streams to the design of materials for contaminant removal, I am interested in how environmental conditions shape the fate and movement of elements.
+## About my research
 
-> **A central question:** How do changes in water and oxygen availability alter the processes that retain, transform, or release nutrients and contaminants?
+My research connects biogeochemistry, hydrology, and environmental engineering to understand how changing conditions influence water quality and contaminant fate. I work across wetlands, streams, and engineered treatment systems.
 
-## Research areas
+</div>
+<div>
+{% if site.data.photos.size > 0 %}
+<div class="rotator" role="group" aria-roledescription="carousel" aria-label="Research photographs">
+  <div class="rot-viewport">
+    {% for photo in site.data.photos %}
+    <figure class="rot-slide{% if forloop.first %} is-active{% endif %}"{% unless forloop.first %} aria-hidden="true"{% endunless %}>
+      <img src="{{ photo.file | relative_url }}" alt="{{ photo.alt | escape }}">
+      <figcaption>{{ photo.caption | escape }}</figcaption>
+    </figure>
+    {% endfor %}
+  </div>
+  {% if site.data.photos.size > 1 %}
+  <div class="rot-controls">
+    <button type="button" class="rot-prev" aria-label="Previous photo">&#8249;</button>
+    <button type="button" class="rot-toggle" aria-label="Pause photo rotation">Pause</button>
+    <button type="button" class="rot-next" aria-label="Next photo">&#8250;</button>
+    <span class="rot-count" aria-hidden="true"></span>
+  </div>
+  {% endif %}
+</div>
+{% else %}
+<div class="ph">Add your own research photos</div>
+{% endif %}
+</div>
+</div>
+
+<div class="full-width-section section-light" markdown="1">
+
+## What I study
 
 <div class="theme-grid" markdown="1">
+
 <div class="theme-card" markdown="1">
-### Wetlands and redox
+### Radionuclides in streams and wetlands
 
-Investigating how changing oxygen conditions influence contaminant transformation and retention in soils and wetlands.
+How do radionuclides released from nuclear processing partition between soil 
+and water, and how do changes in climate and hydrology affect their mobility?
 
-[Explore this work](research/#wetlands)
+[Read more]({{ '/research/#wetlands' | relative_url }})
 </div>
+
 <div class="theme-card" markdown="1">
+### Waste and runoff management
+
+How drying and rewetting influence stream chemistry and water quality.
+
+[Read more]({{ '/research/#streams' | relative_url }})
+</div>
+
+<div class="theme-card" markdown="1">
+### Coastal wetlands
+
+How do sea level rise, land development, and intensifying weather patterns 
+alter biogeochemical cycles in coastal wetlands?
+
+[Read more]({{ '/research/#materials' | relative_url }})
+</div>
+
+<div class="theme-card" markdown="1">
+
 ### Non-perennial streams
 
-Exploring how drying and rewetting shape stream chemistry, microbial activity, and water quality.
+What happens to water chemistry when streams periodcally stop flowing?
 
-[Explore this work](research/#streams)
+[Read more](research/#your-section)
+
 </div>
-<div class="theme-card" markdown="1">
-### Materials for water treatment
 
-Developing and evaluating biochar-based approaches to remove contaminants from water.
 
-[Explore this work](research/#materials)
+</div>
+</div>
+
+<div class="updates-grid" markdown="1">
+
+<div class="updates-column" markdown="1">
+
+
+## Recent publications
+
+- **Berens, M.J.**, Wood, A., Kolka, R., and Chun, C.L. (2026).
+  Activated carbon reshapes the relationship between mercury methylation
+  and sulfate reduction in a sediment bioelectrochemical treatment system.
+  *ACS ES&T Water*, 6(10), 6555–6564.
+  [DOI](https://doi.org/10.1021/acsestwater.6c00710){: .doi }
+
+- **Berens, M.J.**, Schwaner, G.W., and Herndon, E.M. (2026).
+  Carbon and nutrient mobilization across inundation gradients in an
+  emerging freshwater delta. *Environmental Science: Processes & Impacts*,
+  28, 1653–1666.
+  [DOI](https://doi.org/10.1039/D6EM00129G){: .doi }
+
+- Herndon, E.M., **Berens, M.J.**, Pilla, R.M., and Schwaner, G.W. (2025).
+  Temporal patterns in soil redox potential vary across a freshwater
+  coastal delta. *Hydrological Processes*, 39(11), e70338.
+  [DOI](https://doi.org/10.1002/hyp.70338){: .doi }
+
+- Guimond, J., Grande, E., Michael, H., Pratt, D., Herndon, E.,
+  Noyce, G., Ward, N., Forbrich, I., Regier, P., **Berens, M.J.**,
+  and Arora, B. (2025). The hidden influence of terrestrial groundwater
+  on salt marsh function and resilience. *Nature Water*, 3, 157–166.
+  [DOI](https://doi.org/10.1038/s44221-024-00384-6){: .doi }
+
+[See all publications](publications/)
+</div>
+
+<div class="updates-column" markdown="1">
+## News
+
+<div class="news-item" markdown="1">
+### September 2026
+
+**New publication in ACS ES&T Water**
+
+Our new paper explores how carbon amendments affect sulfur and mercury
+cycling in sediment bioelectrochemical treatment systems.
+[Read the paper](https://doi.org/10.1021/acsestwater.6c00710)
+</div>
+
+<div class="news-item" markdown="1">
+### June 2026
+
+**Dr. Berens joins Clemson University**
+
+Matthew joins Clemson as a Research Assistant Professor in
+the Department of Environmental Engineering and Earth Sciences.
+</div>
+
+
+
 </div>
 </div>
 
 <div class="callout" markdown="1">
 ## Interested in working together?
 
-I welcome conversations about research collaborations, student opportunities, and shared questions in environmental chemistry and water quality.
+I welcome inquiries about research collaborations and shared questions in environmental chemistry and water quality.
 
-[Get in touch](contact/)
+[Get in touch](mailto:berens@clemson.edu){: .contact-button }
 </div>
