@@ -349,11 +349,11 @@ p {
   background: var(--brand);
   color: var(--brand-ink);
   border-color: var(--brand);
-=======
+}
+
 .content h2 {
-  font:400 clamp(1.5rem,3vw,2rem)/1.2 var(--serif);
-  margin:2.8rem 0 1rem;
->>>>>>> 6ed5a12222d7e3c24797c09f5870493b98e610f8
+  font: 400 clamp(1.5rem, 3vw, 2rem)/1.2 var(--serif);
+  margin: 2.8rem 0 1rem;
 }
 
 .button.solid:hover {
