@@ -83,7 +83,7 @@ Investigating how redox conditions and soil organic matter influence iodine spec
 
 ## Non-perennial streams
 
-*How can we improve the treatment of complex mixtures in stormwater, agricultural runoff, and waste-impacted waters?*{: .research-question }
+*What happens to water chemistry when streams periodically stop flowing?*{: .research-question }
 
 I am interested in designing and evaluating treatment strategies that respond to changes in contaminant mixtures and environmental conditions. This work includes biochar and related materials for capturing contaminants and bioelectrochemical approaches for managing sulfate-impacted freshwater systems.
 

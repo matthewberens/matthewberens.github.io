@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # Matthew Berens research website
 
 A starting website with separate Markdown pages and a shared design. This is a draft: review all wording and add verified contact information, affiliations, publications, photos, and links before publishing.
@@ -27,4 +26,3 @@ With Ruby and Jekyll installed, run `jekyll serve` from this folder and open the
 - Edit the colors and visual design freely. This website uses its own stylesheet inspired by the reference site's general structure.
 =======
 # matthewberens.github.io
->>>>>>> a3b25164eaedcd05b94fbafc029d95d41ef21c1b
