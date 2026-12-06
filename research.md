@@ -31,7 +31,11 @@ Investigating how differences in inundation and soil properties influence carbon
 </div>
 
 </div>
-<div class="research-photo-placeholder">Add a wetland photo</div>
+<figure class="research-photo">
+  <img src="{{ '/assets/images/iodine.jpg' | relative_url }}"
+       alt="">
+
+</figure>
 </div>
 </article>
 
@@ -41,7 +45,8 @@ Investigating how differences in inundation and soil properties influence carbon
 
 ## Waste and runoff management
 
-*How do drying and rewetting alter the chemistry of streams and the water they carry downstream?*{: .research-question }
+*How can we apply principles of biogeochemistry to develop better strategies 
+for managing solid waste, wastewater, and stormwater runoff?*{: .research-question }
 
 Streams that periodically stop flowing undergo substantial changes in water availability, oxygen, and microbial activity. I am interested in how these transitions influence dissolved organic matter, nutrient transformations, and water quality across changing stream networks.
 
@@ -52,7 +57,11 @@ Exploring how non-perennial flow regimes influence the composition and potential
 </div>
 
 </div>
-<div class="research-photo-placeholder">Add a stream photo</div>
+<figure class="research-photo">
+  <img src="{{ '/assets/images/bes.jpg' | relative_url }}"
+       alt="Bioelectrochemical remediation system">
+
+</figure>
 </div>
 </article>
 
@@ -73,7 +82,11 @@ Investigating how redox conditions and soil organic matter influence iodine spec
 </div>
 
 </div>
-<div class="research-photo-placeholder">Add a research photo</div>
+<figure class="research-photo">
+  <img src="{{ '/assets/images/porewater.jpg' | relative_url }}"
+       alt="Bioelectrochemical remediation system">
+
+</figure>
 </div>
 </article>
 
@@ -94,7 +107,11 @@ Exploring how sorbent properties and water chemistry influence the capture and l
 </div>
 
 </div>
-<div class="research-photo-placeholder">Add a treatment or field photo</div>
+<figure class="research-photo">
+  <img src="{{ '/assets/images/culverts.jpg' | relative_url }}"
+       alt="">
+
+</figure>
 </div>
 </article>
 

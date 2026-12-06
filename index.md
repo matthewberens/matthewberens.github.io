@@ -12,7 +12,8 @@ intro: I study how water, chemistry, and microorganisms control the movement and
 
 ## About my research
 
-My research connects biogeochemistry, hydrology, and environmental engineering to understand how changing conditions influence water quality and contaminant fate. I work across wetlands, streams, and engineered treatment systems.
+Dr. Berens is part of the Department of Environmental Engineering and Earth Sciences at Clemson University.
+
 
 </div>
 <div>
@@ -53,15 +54,16 @@ My research connects biogeochemistry, hydrology, and environmental engineering t
 How do radionuclides released from nuclear processing partition between soil 
 and water, and how do changes in climate and hydrology affect their mobility?
 
-[Read more]({{ '/research/#wetlands' | relative_url }})
+[Read more]({{ '/research/#wradionuclides' | relative_url }})
 </div>
 
 <div class="theme-card" markdown="1">
 ### Waste and runoff management
 
-How drying and rewetting influence stream chemistry and water quality.
+How can we apply principles of biogeochemistry to develop better strategies 
+for managing solid waste, wastewater, and stormwater runoff?
 
-[Read more]({{ '/research/#streams' | relative_url }})
+[Read more]({{ '/research/#runoff' | relative_url }})
 </div>
 
 <div class="theme-card" markdown="1">
@@ -70,16 +72,16 @@ How drying and rewetting influence stream chemistry and water quality.
 How do sea level rise, land development, and intensifying weather patterns 
 alter biogeochemical cycles in coastal wetlands?
 
-[Read more]({{ '/research/#materials' | relative_url }})
+[Read more]({{ '/research/#coastal' | relative_url }})
 </div>
 
 <div class="theme-card" markdown="1">
 
 ### Non-perennial streams
 
-What happens to water chemistry when streams periodcally stop flowing?
+What happens to water and soil chemistry when streams stop flowing?
 
-[Read more](research/#your-section)
+[Read more]({{ '/research/#streams' | relative_url }})
 
 </div>
 
@@ -147,10 +149,14 @@ the Department of Environmental Engineering and Earth Sciences.
 </div>
 </div>
 
+<div class="full-width-section section-light" markdown="1">
+
 <div class="callout" markdown="1">
 ## Interested in working together?
 
 I welcome inquiries about research collaborations and shared questions in environmental chemistry and water quality.
 
 [Get in touch](mailto:berens@clemson.edu){: .contact-button }
+</div>
+
 </div>

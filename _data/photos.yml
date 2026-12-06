@@ -2,4 +2,48 @@
 # - file: /assets/images/fieldwork.jpg
 #   alt: Description of the photograph
 #   caption: Fieldwork in 2026
-[]
+
+
+- file: /assets/images/WLD_platform.jpg
+  alt: Platform containing research sensors in the Wax Lake Delta, Louisiana
+  caption: Wax Lake Delta sensor platform
+
+- file: /assets/images/WLD_boat.jpg
+  alt: Riding on a boat through cypress swamps in the Wax Lake Delta, Louisiana
+  caption: Louisiana cypress swamps
+
+- file: /assets/images/urbanstream.jpg
+  alt: Dr. Berens taking notes along an urban stream in Oak Ridge, Tennessee
+  caption: Urban stream data collection
+
+- file: /assets/images/rainbow.jpg
+  alt: rainbow over the tundra
+  caption: Rainbow over Alaskan tundra
+
+- file: /assets/images/airboat.jpg
+  alt: people standing next to an airboat in the Wax Lake Delta, Louisiana
+  caption: Wax Lake Delta fieldwork
+
+- file: /assets/images/bes.jpg
+  alt: Bioelectrochemical system for treating wastewater
+  caption: Bioelectrochemical remediation
+
+- file: /assets/images/thermokarst.jpg
+  alt: Thermokarst lake
+  caption: Thermokarst lake in Fairbanks, AK
+
+- file: /assets/images/georgie.jpg
+  alt: Researcher sampling from a stream
+  caption: Non-perennial stream sampling
+
+- file: /assets/images/irontundra.jpg
+  alt: Iron flocs on tundra soil
+  caption: Iron-rich tundra soil
+
+- file: /assets/images/culverts.jpg
+  alt: Culverts in a stream
+  caption: Urban streams
+
+- file: /assets/images/sipperstundra.jpg
+  alt: porewater sampling in tundra
+  caption: Soil porewater sampling in Alaskan tundra
