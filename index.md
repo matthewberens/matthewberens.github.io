@@ -3,8 +3,7 @@ layout: default
 title: Home
 nav: home
 eyebrow: Matthew Berens · Clemson University
-heading: How do changing environments shape the chemistry of water and soils?
-intro: I study how water, chemistry, and microorganisms control the movement and transformation of nutrients and contaminants in wetlands, streams, and engineered systems.
+heading: Working at the interface between environmental chemistry and engineering solutions for a changing world.
 ---
 
 <div class="two-col" markdown="1">
@@ -13,6 +12,15 @@ intro: I study how water, chemistry, and microorganisms control the movement and
 ## About my research
 
 Dr. Berens is part of the Department of Environmental Engineering and Earth Sciences at Clemson University.
+His research explores how changing environmental conditions and land use influence the chemical and biological
+processes that control nutrients and contaminants in soil and water. He combines field observations, 
+laboratory experiments, and analytical chemistry to address challenges in environmental quality
+and remediation.
+
+Dr. Berens is also a licensed professional engineer in the state of North Carolina. Before arriving at Clemson in 2026,
+he held postdoctoral positions at Oak Ridge National Laboratory and the Natural Resources Research Institute.
+
+
 
 
 </div>
@@ -125,6 +133,8 @@ What happens to water and soil chemistry when streams stop flowing?
 <div class="updates-column" markdown="1">
 ## News
 
+
+
 <div class="news-item" markdown="1">
 ### September 2026
 
@@ -134,6 +144,8 @@ Our new paper explores how carbon amendments affect sulfur and mercury
 cycling in sediment bioelectrochemical treatment systems.
 [Read the paper](https://doi.org/10.1021/acsestwater.6c00710)
 </div>
+
+
 
 <div class="news-item" markdown="1">
 ### June 2026
@@ -145,6 +157,17 @@ the Department of Environmental Engineering and Earth Sciences.
 </div>
 
 
+<div class="news-item" markdown="1">
+### June 2026
+
+**New publication in Environmental Science: Processes & Impacts**
+
+Our new paper investigates carbon and nutrient mobilization across inundation gradients in an emerging freshwater delta.
+[Read the paper](https://doi.org/10.1039/D6EM00129G)
+</div>
+
+
+
 
 </div>
 </div>
@@ -154,7 +177,7 @@ the Department of Environmental Engineering and Earth Sciences.
 <div class="callout" markdown="1">
 ## Interested in working together?
 
-I welcome inquiries about research collaborations and shared questions in environmental chemistry and water quality.
+I welcome inquiries about research collaborations and shared questions in environmental chemistry and engineering.
 
 [Get in touch](mailto:berens@clemson.edu){: .contact-button }
 </div>

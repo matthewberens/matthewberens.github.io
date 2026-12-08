@@ -795,6 +795,7 @@ h3.sub {
 
 .rotator {
   position: relative;
+  margin-bottom: 2rem;
 }
 
 .rot-viewport {

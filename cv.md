@@ -19,8 +19,8 @@ intro: Research, education, and experience in environmental biogeochemistry.
 Dr. Berens is a Research Assistant Professor in the Department of Environmental 
 Engineering and Earth Sciences at Clemson University. He studies how environmental 
 change impacts the movement of carbon, nutrients, and contaminants through 
-soil and water, and how we can use that understanding to engineering more effective
-waste management technologies. He earned a B.S. in Biochemistry/Molecular Biology 
+soil and water, and how we can use that understanding to engineer more effective
+runoff and waste management technologies. He earned a B.S. in Biochemistry/Molecular Biology 
 and a B.A. in Chemistry from Bethel University (2015), and a Ph.D. in Civil 
 Engineering from the University of Minnesota (2020). He conducted postdoctoral 
 research at the Natural Resources Research Institute (2021-2023) and Oak Ridge National 

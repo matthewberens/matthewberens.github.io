@@ -6,7 +6,7 @@
 
 - file: /assets/images/WLD_platform.jpg
   alt: Platform containing research sensors in the Wax Lake Delta, Louisiana
-  caption: Wax Lake Delta sensor platform
+  caption: Wax Lake Delta
 
 - file: /assets/images/WLD_boat.jpg
   alt: Riding on a boat through cypress swamps in the Wax Lake Delta, Louisiana
@@ -14,15 +14,15 @@
 
 - file: /assets/images/urbanstream.jpg
   alt: Dr. Berens taking notes along an urban stream in Oak Ridge, Tennessee
-  caption: Urban stream data collection
+  caption: Urban streams
 
 - file: /assets/images/rainbow.jpg
   alt: rainbow over the tundra
-  caption: Rainbow over Alaskan tundra
+  caption: Alaskan tundra
 
 - file: /assets/images/airboat.jpg
   alt: people standing next to an airboat in the Wax Lake Delta, Louisiana
-  caption: Wax Lake Delta fieldwork
+  caption: Wax Lake Delta
 
 - file: /assets/images/bes.jpg
   alt: Bioelectrochemical system for treating wastewater
@@ -30,7 +30,7 @@
 
 - file: /assets/images/thermokarst.jpg
   alt: Thermokarst lake
-  caption: Thermokarst lake in Fairbanks, AK
+  caption: Thermokarst lake
 
 - file: /assets/images/georgie.jpg
   alt: Researcher sampling from a stream
@@ -46,4 +46,4 @@
 
 - file: /assets/images/sipperstundra.jpg
   alt: porewater sampling in tundra
-  caption: Soil porewater sampling in Alaskan tundra
+  caption: Alaskan tundra
